@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Caption Generator</title>
+<style>
+body{font-family:Arial; background:#ffe4f1; text-align:center; padding:30px}
+.box{background:white; padding:25px; border-radius:20px; max-width:500px; margin:auto; box-shadow:0 0 20px #ffb6d9}
+input,select,button{padding:12px; width:90%; margin:10px; border-radius:10px; border:1px solid #ddd}
+button{background:#ff4d9d; color:white; border:none; font-weight:bold; cursor:pointer}
+#result{text-align:left; margin-top:15px}
+p{background:#fff0f7; padding:10px; border-radius:10px}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>✨ AI Caption Generator</h1>
+<p>Apni photo ke liye perfect caption banao</p>
+
+<input id="topic" placeholder="Topic likho... jaise chai, friends, rain">
+<select id="mood">
+<option value="aesthetic">Aesthetic 🌸</option>
+<option value="funny">Funny 😂</option>
+<option value="attitude">Attitude 😎</option>
+<option value="sad">Sad 💔</option>
+</select>
+<button onclick="generate()">Generate Captions ✨</button>
+<div id="result"></div>
+</div>
+
+<script>
+function generate(){
+let topic = document.getElementById("topic").value || "life";
+let mood = document.getElementById("mood").value;
+let captions = [];
+
+if(mood=="aesthetic"){
+captions = [
+`Soft moments, ${topic} vibes 🌸✨`,
+`Romanticizing my ${topic} era 💭`,
+`Peace looks good on me, specially with ${topic} 🤍`,
+`Golden hour + ${topic} = perfect day 🌅`,
+`Little joys, like ${topic} ✨`
+];
+}
+if(mood=="funny"){
+captions = [
+`${topic} ne phir se mera mood bana diya 😂`,
+`Mera ${topic} aur main, best jodi 😜`,
+`Warning: ${topic} dekh kar hasi aa sakti hai 🤣`,
+`Zindagi me ${topic} ho to tension kaisi 😂`,
+`${topic} is my therapy 😅`
+];
+}
+if(mood=="attitude"){
+captions = [
+`Mera ${topic}, meri marzi 😎`,
+`Log kehte hain attitude hai, main kehti hun ${topic} hai 🔥`,
+`Queen vibes only, with ${topic} 👑`,
+`No explanation, just ${topic} 😎✨`,
+`Level up with ${topic} 💅`
+];
+}
+if(mood=="sad"){
+captions = [
+`${topic} bhi ab pehle jaisa nahi raha 💔`,
+`Kuch baatein ${topic} ke saath hi reh gayi 🥀`,
+`Muskura rahi hun, par ${topic} yaad aa raha hai 💭`,
+`Dil halka hai, ${topic} bhari hai 🖤`,
+`Akelepan me bhi ${topic} saath hai 🌙`
+];
+}
+document.getElementById("result").innerHTML = captions.map(c=>`<p>${c}</p>`).join("");
+}
+</script>
+</body>
+</html>
