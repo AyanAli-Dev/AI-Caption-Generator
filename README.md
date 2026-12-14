@@ -10,4 +10,4 @@ Instagram ke liye AI style captions banane wali website.
 ## Tech Used
 HTML, CSS, JavaScript
 
-Made by Semona 💖
+Made by AyanAli-Dev
